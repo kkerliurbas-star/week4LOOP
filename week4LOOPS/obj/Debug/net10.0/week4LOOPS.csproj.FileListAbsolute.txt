@@ -1,0 +1,14 @@
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\bin\Debug\net10.0\week4LOOPS.exe
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\bin\Debug\net10.0\week4LOOPS.deps.json
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\bin\Debug\net10.0\week4LOOPS.runtimeconfig.json
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\bin\Debug\net10.0\week4LOOPS.dll
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\bin\Debug\net10.0\week4LOOPS.pdb
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\week4LOOPS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\week4LOOPS.AssemblyInfoInputs.cache
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\week4LOOPS.AssemblyInfo.cs
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\week4LOOPS.csproj.CoreCompileInputs.cache
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\week4LOOPS.dll
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\refint\week4LOOPS.dll
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\week4LOOPS.pdb
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\week4LOOPS.genruntimeconfig.cache
+C:\Users\kkerl\source\repos\week4LOOPS\week4LOOPS\obj\Debug\net10.0\ref\week4LOOPS.dll

@@ -1,0 +1,14 @@
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\bin\Debug\net10.0\week4whileLOOP.exe
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\bin\Debug\net10.0\week4whileLOOP.deps.json
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\bin\Debug\net10.0\week4whileLOOP.runtimeconfig.json
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\bin\Debug\net10.0\week4whileLOOP.dll
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\bin\Debug\net10.0\week4whileLOOP.pdb
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\week4whileLOOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\week4whileLOOP.AssemblyInfoInputs.cache
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\week4whileLOOP.AssemblyInfo.cs
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\week4whileLOOP.csproj.CoreCompileInputs.cache
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\week4whileLOOP.dll
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\refint\week4whileLOOP.dll
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\week4whileLOOP.pdb
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\week4whileLOOP.genruntimeconfig.cache
+C:\Users\kkerl\source\repos\week4LOOPS\week4whileLOOP\obj\Debug\net10.0\ref\week4whileLOOP.dll
